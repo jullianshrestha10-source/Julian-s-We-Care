@@ -1,0 +1,26 @@
+Retinol, Neutro,277,2500.0,USA  
+
+Face Wash, Hima,146,1600.0,India  
+
+Sunscreen, Aqua,186,2000.0,India  
+
+Johnson, Baby Cream,1,500,India  
+
+Moisturizer, Cetaphil,118,1500.0,USA  
+
+Face Serum, The Ordinary,74,2500.0,Canada  
+
+Aloe Gel, Holika,244,1000.0,South Korea  
+
+Acne Cream, Clearasil,90,1800.0,UK  
+
+Night Cream, Olay,50,2200.0,USA  
+
+Toner, Thayers,1120,1700.0,USA  
+
+Perfume,Vershe Eros,10101,4500,Austrilia
+
+LIP BAM,HIMALAYAN,100,50,Nepal
+
+Hair searum,Strix,1000,450,India
+

@@ -1,0 +1,2423 @@
+
+--- Invoice ---
+Customer Name: Julian
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 20.0
+Total Cost: 40.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: juli
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 5
+Free Items: 1
+Cost Price per unit: 20.0
+Total Cost: 100.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: julian
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqualogica
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 700.0
+Total Cost: 4200.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+Customer Name: fff
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqualogica
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 700.0700.0
+Total Cost: 4200.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+Customer Name: jjj
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqualogica
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 700.0700.0
+Total Cost: 4200.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+Customer Name: jjj
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 20.020.0
+Total Cost: 80.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: jjj
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 1000.01000.0
+Total Cost: 4000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 20.020.0
+Total Cost: 80.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 40.0
+Total Cost: 80.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 40.0
+Total Cost: 80.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 40.0
+Total Cost: 80.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 2000.0
+Total Cost: 2000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 40.0
+Total Cost: 80.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 40.0
+Total Cost: 80.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 1100.0
+Total Cost: 1100.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 22.0
+Total Cost: 44.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 22.0
+Total Cost: 44.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 22.0
+Total Cost: 22.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 1100.0
+Total Cost: 1100.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 22.0
+Total Cost: 44.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 1100.0
+Total Cost: 1100.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 22.0
+Total Cost: 44.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 3
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqualogica
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 770.0
+Total Cost: 2310.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 24.2
+Total Cost: 48.4
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqualogica
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 1540.0
+Total Cost: 4620.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+Customer Name: 
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 48.4
+Total Cost: 145.2
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 40.0
+Total Cost: 80.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: jjj
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 2000.0
+Total Cost: 6000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: jjj
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 4000.0
+Total Cost: 4000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 6
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 6
+Free Items: 2
+Cost Price per unit: 8000.0
+Total Cost: 48000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 3
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 80.0
+Total Cost: 240.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 3
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 160.0
+Total Cost: 480.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 2000.0
+Total Cost: 2000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 4000.0
+Total Cost: 4000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 8000.0
+Total Cost: 8000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 16000.0
+Total Cost: 16000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 16000.0
+Total Cost: 16000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 16000.0
+Total Cost: 16000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 16000.0
+Total Cost: 16000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 100.0
+Total Cost: 200.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 100.0
+Total Cost: 200.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 100.0
+Total Cost: 200.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 100.0
+Total Cost: 200.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 400.0
+Total Cost: 800.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 800.0
+Total Cost: 1600.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 1600.0
+Total Cost: 3200.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 3200.0
+Total Cost: 6400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 2000.0
+Total Cost: 2000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 2000.0
+Total Cost: 4000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 200.0
+Total Cost: 600.0
+Country of Origin: Switzerland
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 2000.0
+Total Cost: 6000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 2000.0
+Total Cost: 2000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 2000.0
+Total Cost: 2000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 2000.0
+Total Cost: 6000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqualogica
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 1400.0
+Total Cost: 1400.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+Customer Name: 3
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqualogica
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 1400.0
+Total Cost: 4200.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqualogica
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 1400.0
+Total Cost: 1400.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+Customer Name: 4
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqualogica
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 1400.0
+Total Cost: 4200.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 2000.0
+Total Cost: 2000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 1
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 1
+Free Items: 0
+Cost Price per unit: 2000.0
+Total Cost: 2000.0
+Country of Origin: France
+-------------------
+
+--- Invoice ---
+Customer Name: 2
+2,Skin Cleanser,Cetaphil,2,0,200.0,400.0,Switzerland
+-------------------------------------------------------------------------------------
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+------------------------------------------------------------------------------
+Customer Name: 1
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 200.0
+Total Cost: 600.0
+Country of Origin: Switzerland
+------------------------------------------------------------------------------
+Customer Name: Julian
+Product ID: 1
+Product Name: Vitamin C Serum
+Brand: Garnier
+Quantity Sold: 3
+Free Items: 1
+Cost Price per unit: 2000.0
+Total Cost: 6000.0
+Country of Origin: France
+------------------------------------------------------------------------------
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+
+--- Invoice ---
+Customer Name: 2
+Product ID: 2
+Product Name: Skin Cleanser
+Brand: Cetaphil
+Quantity Sold: 2
+Free Items: 0
+Cost Price per unit: 200.0
+Total Cost: 400.0
+Country of Origin: Switzerland
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+
+--- Invoice ---
+Customer Name: Julian
+Product ID: 4
+Product Name: Julian
+Brand: LOYAL
+Quantity Sold: 4
+Free Items: 1
+Cost Price per unit: 6000.0
+Total Cost: 24000.0
+Country of Origin: PAKISTAN
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+
+--- Invoice ---
+Customer: Ram
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+5,Julian,Loyalll,16,5,20000.0,320000.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 2
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Skin Cleanser,Cetaphil,2,0,200.0,400.0
+----------------------------------------
+
+--- Invoice ---
+Customer: Julian
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Skin Cleanser,Cetaphil,2,0,200.0,400.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Skin Cleanser,Cetaphil,2,0,200.0,400.0
+----------------------------------------
+
+--- Invoice ---
+Customer: Julian
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+5,Julian,Loyalll,5,1,20000.0,100000.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+1,Retinol,Neutro,2,0,5000.0,10000.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Face Wash,Hima,2,0,360.0,720.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+1,Retinol,Neutro,1,0,5000.0,5000.0
+----------------------------------------
+
+--- Invoice ---
+Customer: Julian
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+11,Johnson,Baby cream,3,1,2000.0,6000.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+11,Johnson,Baby cream,11,3,2000.0,22000.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 3
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Face Wash,Hima,2,0,720.0,1440.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 2
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Face Wash,Hima,2,0,720.0,1440.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 2
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Face Wash,Hima,2,0,720.0,1440.0
+----------------------------------------
+
+--- Invoice ---
+Customer: 2
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Face Wash,Hima,2,0,720.0,1440.0
+----------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-04 04:46:17
+Customer: Julian
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,5,1,2800.0,14000.0
+----------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-04 06:02:56
+Customer: Julian
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,10,3,2800.0,28000.0
+----------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-04 06:36:29
+Customer: Julian
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+----------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-05 08:31:25
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Face Wash,Hima,2,0,720.0,1440.0
+----------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-06 16:51:24
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+----------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-06 16:53:23
+Customer: julian shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+1,Retinol,Neutro,1,0,500.0,500.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-06 16:54:27
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+1,Retinol,Neutro,1,0,500.0,500.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 10:11:02
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 10:20:29
+Customer: Julian
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 10:29:58
+Customer: 3
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 10:30:31
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 10:35:03
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 10:35:27
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 10:40:13
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 10:40:46
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 11:05:33
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 11:28:12
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 11:28:53
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 11:39:22
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,2800.0,11200.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 11:40:21
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+50,Julian,Name,1,0,3000,3000.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 11:41:31
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+50,Julian,Name,1000,333,3000,3000000.0
+-----------------------------------
+
+    --- Invoice ---
+    Date & Time: 2025-05-11 11:58:52
+    Customer: 5
+    ID    Name                Brand           Qty   Free   Unit Price   Total
+    ----------------------------------------------------------------------------
+    3    Sunscreen    Aqua    4    1    5600.0    22400.0
+    ----------------------------------------------------------------------------
+    
+
+    --- Invoice ---
+    Date & Time: 2025-05-11 11:59:51
+    Customer: Julian
+    ID    Name                Brand           Qty   Free   Unit Price   Total
+    ----------------------------------------------------------------------------
+    4    Nepal Cream     LOYAL    5    1    6000.0    30000.0
+    ----------------------------------------------------------------------------
+    
+
+--- Invoice ---
+Date & Time: 2025-05-11 12:05:37
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 12:06:08
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+---------- Invoice -----------
+
+---------- Invoice -----------
+
+---------- Invoice -----------
+
+---------- Invoice -----------
+
+--- Invoice ---
+Date & Time: 2025-05-11 12:15:46
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+---------- Invoice -----------
+
+--- Invoice ---
+Customer Name: 5
+Product ID: 3
+Product Name: Sunscreen
+Brand: Aqua
+Quantity Sold: 4
+Free Items: 1
+Cost Price per unit: 5600.0
+Total Cost: 22400.0
+Country of Origin: India
+-------------------
+
+--- Invoice ---
+
+--- Invoice ---
+
+--- Invoice ---
+Date & Time: 2025-05-11 12:31:33
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 12:32:30
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 12:33:01
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-11 12:33:30
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+60,1,1,1,0,1,1.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-12 11:10:50
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-12 11:10:57
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-12 11:11:24
+Customer: 7
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+4,Nepal Cream, LOYAL,5,1,6000.0,30000.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-12 11:39:15
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-12 11:40:04
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+1,Retinol,Neutro,50,16,500.0,25000.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-12 11:45:05
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-12 11:46:24
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+5,Acne Gel, La Roche,7,2,2200.0,15400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-12 22:40:28
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-12 22:41:58
+Customer: Julian
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+11,Baby boy cream,Johnson,200,66,250,50000.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 11:48:31
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+2,Face Wash,Hima,3,1,720.0,2160.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 11:50:39
+Customer: Julian Shrestha
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,5,1,5600.0,28000.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 11:51:12
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 11:52:31
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 11:53:01
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,5600.0,22400.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 17:37:33
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+3,Sunscreen,Aqua,4,1,11200.0,44800.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 17:37:41
+Customer: 4
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+1,Retinol,Neutro,3,1,1000.0,3000.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 17:38:23
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+4,Nepal Cream, LOYAL,5,1,12000.0,60000.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 17:38:48
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+4,Nepal Cream, LOYAL,5,1,12000.0,60000.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 17:39:08
+Customer: 1
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+5,Acne Gel, La Roche,5,1,4400.0,22000.0
+-----------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 17:39:24
+Customer: 5
+ID,Name,Brand,Quantity,Free Items,Unit Price,Total Cost
+5,Acne Gel, La Roche,5,1,4400.0,22000.0
+-----------------------------------
+
+--- Invoice ---
+
+--- Invoice ---
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:15:33
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:19:56
+Customer: 1
+ID       Name            Brand           Qty   Free  Unit Price  Total Cost
+--------------------------------------------------------------------------------
+3      Sunscreen           Aqua           4     1     2000.0          8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:21:52
+Customer: 4
+ID       Name            Brand           Qty   Free  Unit Price  Total Cost
+--------------------------------------------------------------------------------
+3      Sunscreen           Aqua           4     1     2000.0   8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:22:19
+Customer: 5
+ID       Name            Brand           Qty   Free  Unit Price  Total Cost
+--------------------------------------------------------------------------------
+3      Sunscreen           Aqua           4     1     2000.0   8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:23:04
+Customer: 5
+ID       Name            Brand           Qty   Free  Unit Price  Total Cost
+--------------------------------------------------------------------------------
+3      Sunscreen           Aqua           4     1     2000.0   8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:23:31
+Customer: 5
+ID       Name            Brand           Qty   Free  Unit Price  Total Cost
+--------------------------------------------------------------------------------
+4      Nepal Cream            LOYAL           5     1     2250.0   11250.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:39:33
+Customer: 5
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3   Sunscreen            Aqua          4       1      2000.0  8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:43:56
+Customer: 5
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen           Aqua          4       1      2000.0  8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:46:40
+Customer: 5
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen           Aqua           4        1        2000.0    8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:48:18
+Customer: 6
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+4    Nepal Cream            LOYAL           5         1         2250.0      11250.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:54:02
+Customer: 5
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen           Aqua           4         1         2000.0      8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:54:55
+Customer: 1
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+2    Face Wash           Hima           1         0         1600.0      1600.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:58:05
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+7    Aloe Gel            Patan          500       166       200.0       100000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 21:59:55
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+9    Eye Cream           L'Oreal        10        3         2400.0      24000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 22:01:09
+Customer: 1
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+6    Night Cream         Pond's         6         2         1900.0      11400.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 22:07:35
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+8    Olay Cream          Olay           10        3         4000.0      40000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 22:21:23
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+7    Aloe Gel            Patan          3         1         400.0       1200.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 22:42:05
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol             Neutro         1         0         2500.0      2500.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 22:51:21
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+4    Nepal Cream          LOYAL         5         1         4500.0      22500.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 22:54:20
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+11   Searum              Strix          10        3         800.0       8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 22:56:42
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+11   Searum              Strix          1         0         800.0       800.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-13 22:58:27
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol             Neutro         1         0         2500.0      2500.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 00:12:48
+Customer: Julian Shrestha
+Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+Face Wash            Hima          2         0          1600.0     3200.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 00:48:28
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+2    Face Wash            Hima          20        6          1600.0     32000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 00:52:15
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3         1          2000.0     6000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:04:20
+Customer: Julian
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         43          172.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:04:52
+Customer: 5
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         38          152.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:06:35
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+4    2                   Julian         2         0         2000        4000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:07:27
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         33          132.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:11:36
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         28          112.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:16:02
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+4    2                   Julian         1         0         2000        2000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:17:13
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+4    2                   Julian         100       33        2000        200000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:21:15
+Customer: Julian
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+4    2                   Julian         100       33        2000        200000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:27:39
+Customer: Julian 
+ID   Name                Brand          Qty      Unit Price  Total
+------------------------------------------------------------------------
+3    Sunscreen            Aqua          100        2000.0     200000.0
+------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:39:45
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Unit Price  Total
+------------------------------------------------------------------------
+3    Sunscreen            Aqua          4          2000.0     8000.0
+------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:40:29
+Customer: Ram
+ID   Name                Brand          Qty      Unit Price  Total
+------------------------------------------------------------------------
+4    2                   Julian         5         2000        10000.0
+------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:42:10
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+------------------------------------------------------------------------
+3    Sunscreen            Aqua          3          2000.0     6000.0
+------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:43:31
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Unit Price  Total
+------------------------------------------------------------------------
+3    Sunscreen            Aqua          3          2000.0     6000.0
+------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:53:18
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Unit Price  Total
+--------------------------------------------------------------------------------
+4    2                   Julian         6         2000        12000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:53:52
+Customer: 3
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3         1          2000.0     6000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:56:50
+Customer: 5
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1          2000.0     8000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:57:01
+Customer: 3
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol              Neutro        2         0          2500.0     5000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 01:57:41
+Customer: 3
+ID   Name                Brand          Qty       Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3          2000.0     6000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:14:59
+Customer: 3
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+2    Face Wash            Hima          3         1         3200.0      9600.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:17:21
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3         1         4000.0      12000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:23:19
+Customer: Julain
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3         1         4000.0      12000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:25:40
+Customer: Julian
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3         1         4000.0      12000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:37:27
+Customer: Julian
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         4000.0      16000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:50:17
+Customer: Julian Shrestha
+ID   Name                Brand          Qty       Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          40        2000.0      80000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:51:30
+Customer: Julian
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3         1         4000.0      12000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:51:48
+Customer: Julian
+ID   Name                Brand          Qty       Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3         1         4000.0      12000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:53:35
+Customer: Julian
+ID   Name                Brand          Qty       Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3         2000.0      6000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:55:49
+Customer: Julian
+ID   Name                Brand          Qty       Unit Price  Total
+--------------------------------------------------------------------------------
+2    Face Wash            Hima          7         1600.0      11200.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Date & Time: 2025-05-14 02:56:06
+Customer: Julian
+ID   Name                Brand          Qty       Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          3         2000.0      6000.0
+--------------------------------------------------------------------------------
+
+--- Invoice ---
+Customer: Julian
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         4000.0      16000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Customer: Sabin
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol              Neutro        20        6         5000.0      100000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol              Neutro        1         2500.0      2500.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Customer: 1
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol              Neutro        1         0         5000.0      5000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Customer: Julian
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         4000.0      16000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+5    Moisturizer          Cetaphil      6         1500.0      9000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+10   Toner                Thayers       1000      1700.0      1700000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+13   Bottle              Servix         1000      400.0       400000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Customer: 5
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         4000.0      16000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 05:05:37.819172
+Customer: 5
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         4000.0      16000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 05:08:57.309772
+Customer: 5
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         4000.0      16000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 05:09:15.980300
+Customer: 6
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+4    Johnson              Baby Cream    5         1         1000.0      5000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 05:10:07.805719
+Customer: 7
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+5    Moisturizer          Cetaphil      6         1500.0      9000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 05:11:28.219648
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+14   Telephone           Rolex          100       1000.0      100000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 05:46:37.494230
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          6         2         4000.0      24000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 05:48:00.967040
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+2    Face Wash            Hima          11        3         3200.0      35200.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 05:54:30.959208
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+5    Moisturizer          Cetaphil      6         1500.0      9000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 05:54:57.703969
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+7    Aloe Gel             Holika        100       1000.0      100000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 06:03:30.616246
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+11   Perfume             Vershe Eros    10001     4500.0      45004500.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 08:25:38.565302
+Customer: 5
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         4000.0      16000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 08:26:40.721173
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          100       2000.0      200000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 08:30:07.740153
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol              Neutro        100       2500.0      250000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 08:30:39.736434
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+11   Perfume             Vershe Eros    100       4500.0      450000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 08:31:33.482067
+Customer: Julian
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+12   LIP BAM             HIMALAYAN      100       50.0        5000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 10:17:22.682628
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+6    Face Serum           The Ordinary  12        4         5000.0      60000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 10:17:45.855939
+Customer: 1
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol              Neutro        1         0         5000.0      5000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 10:18:10.327061
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          6         2         4000.0      24000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 10:19:16.512027
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+7    Aloe Gel             Holika        5         1         2000.0      10000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 10:39:50.980068
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+6    Face Serum           The Ordinary  10        2500.0      25000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 10:40:40.558638
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol              Neutro        15        2500.0      37500.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 10:51:20.521776
+Customer: 1
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol              Neutro        1         2500.0      2500.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 10:53:14.813594
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Unit Price  Total
+--------------------------------------------------------------------------------
+13   Hair searum         Strix          1000      450.0       450000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 12:35:11.129208
+Customer: Julian Shrestha
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+3    Sunscreen            Aqua          4         1         4000.0      16000.0
+--------------------------------------------------------------------------------
+
+
+--- Invoice ---
+Date & Time: 2025-05-14 12:35:18.619973
+Customer: 3
+ID   Name                Brand          Qty      Free      Unit Price  Total
+--------------------------------------------------------------------------------
+1    Retinol              Neutro        2         0         5000.0      10000.0
+--------------------------------------------------------------------------------
+
